@@ -11,4 +11,14 @@ namespace maths
 	{
 		return arg ? arg / abs(arg) : 0.0;
 	}
+
+	double lerp(double val1, double val2, double t)
+	{
+		return val1 + (val2 - val1) * t;
+	}
+
+	Vector3 lerp(Vector3 val1, Vector3 val2, double t)
+	{
+		return val1 + (val2 - val1) * t;
+	}
 }
