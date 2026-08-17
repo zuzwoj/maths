@@ -5,7 +5,7 @@
 ****************************************************/
 double Vector4::lenSqr() const
 {
-	return sqrt(x * x + y * y + z * z + t * t);
+	return x * x + y * y + z * z + t * t;
 }
 
 void Vector4::normalize()
