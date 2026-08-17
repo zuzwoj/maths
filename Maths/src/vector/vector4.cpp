@@ -3,7 +3,7 @@
 /****************************************************
 * VECTOR INTERFACE FUNCTIONS
 ****************************************************/
-double Vector4::len() const
+double Vector4::lenSqr() const
 {
 	return sqrt(x * x + y * y + z * z + t * t);
 }

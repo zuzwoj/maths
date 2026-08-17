@@ -7,7 +7,8 @@ class Vector4;
 class Vector
 {
 public:
-	virtual double len() const = 0;
+	virtual double len() const;
+	virtual double lenSqr() const = 0;
 	virtual void normalize() = 0;
 };
 
@@ -22,7 +23,7 @@ public:
 	constexpr Vector2(Vector3 v);
 	constexpr Vector2();
 
-	double len() const override;
+	double lenSqr() const override;
 	void normalize() override;
 	void override(Vector2 v);
 
@@ -69,7 +70,7 @@ public:
 	constexpr Vector3(Vector4 v);
 	constexpr Vector3();
 
-	double len() const override;
+	double lenSqr() const override;
 	void normalize() override;
 	void override(Vector3 v);
 	Vector3 crossProduct(Vector3 rhs);
@@ -117,7 +118,7 @@ public:
 	constexpr Vector4(Vector3 v);
 	constexpr Vector4();
 
-	double len() const override;
+	double lenSqr() const override;
 	void normalize() override;
 	void override(Vector4 v);
 

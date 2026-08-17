@@ -3,9 +3,9 @@
 /****************************************************
 * VECTOR INTERFACE FUNCTIONS
 ****************************************************/
-double Vector2::len() const
+double Vector2::lenSqr() const
 {
-	return sqrt(x * x + y * y);
+	return x * x + y * y;
 }
 
 void Vector2::normalize()
