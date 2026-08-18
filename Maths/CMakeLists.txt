@@ -10,17 +10,17 @@ add_library(Maths STATIC
     "src/matrix4x4/invertedProjectionMatrix.cpp"
     "src/matrix4x4/matrix4x4.cpp"
     "src/matrix4x4/projectionMatrix.cpp"
-    src/quaternion.cpp
     "src/matrix4x4/rotationMatrix.cpp"
-    
-    
-    
     "src/matrix4x4/scaleMatrix.cpp"
     "src/matrix4x4/stereoscopicProjectionMatrix.cpp"
     "src/matrix4x4/translationMatrix.cpp"
+    "src/matrix3x3.cpp"
+    "src/quaternion.cpp"
+    "src/vector/vector.cpp"
     "src/vector/vector2.cpp"
     "src/vector/vector3.cpp"
-    "src/vector/vector4.cpp" "include/Maths/functions.h" "src/functions.cpp"       "include/Maths/matrix3x3.h" "include/Maths/matrix.h" "src/matrix3x3.cpp")
+    "src/vector/vector4.cpp" 
+    "src/functions.cpp")
 
 target_include_directories(Maths
     PUBLIC
