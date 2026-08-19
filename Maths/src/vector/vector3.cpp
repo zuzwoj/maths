@@ -1,4 +1,5 @@
 #include "Maths/vector.h"
+#include <stdexcept>
 
 /****************************************************
 * VECTOR INTERFACE FUNCTIONS
@@ -16,6 +17,20 @@ void Vector3::normalize()
 		x /= l;
 		y /= l;
 		z /= l;
+	}
+}
+
+double Vector3::at(unsigned int index) const
+{
+	switch (index) {
+	case 0:
+		return x;
+	case 1:
+		return y;
+	case 2:
+		return z;
+	default:
+		throw std::invalid_argument("Index must be one of the following: 0, 1, 2");
 	}
 }
 
