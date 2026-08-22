@@ -22,7 +22,8 @@ void Vector3::normalize()
 
 double Vector3::at(unsigned int index) const
 {
-	switch (index) {
+	switch (index) 
+	{
 	case 0:
 		return x;
 	case 1:
@@ -31,6 +32,25 @@ double Vector3::at(unsigned int index) const
 		return z;
 	default:
 		throw std::invalid_argument("Index must be one of the following: 0, 1, 2");
+	}
+}
+
+void Vector3::set(unsigned int index, double value)
+{
+	switch (index)
+	{
+	case 0:
+		x = value;
+		break;
+	case 1:
+		y = value;
+		break;
+	case 2:
+		z = value;
+		break;
+	default:
+		// ignore
+		break;
 	}
 }
 

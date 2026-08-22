@@ -23,7 +23,8 @@ void Vector4::normalize()
 
 double Vector4::at(unsigned int index) const
 {
-	switch (index) {
+	switch (index) 
+	{
 	case 0:
 		return x;
 	case 1:
@@ -34,6 +35,28 @@ double Vector4::at(unsigned int index) const
 		return t;
 	default:
 		throw std::invalid_argument("Index must be one of the following: 0, 1, 2, 3");
+	}
+}
+
+void Vector4::set(unsigned int index, double value)
+{
+	switch (index)
+	{
+	case 0:
+		x = value;
+		break;
+	case 1:
+		y = value;
+		break;
+	case 2:
+		z = value;
+		break;
+	case 3:
+		t = value;
+		break;
+	default:
+		// ignore
+		break;
 	}
 }
 

@@ -11,6 +11,7 @@ public:
 	virtual double lenSqr() const = 0;
 	virtual void normalize() = 0;
 	virtual double at(unsigned int index) const = 0;
+	virtual void set(unsigned int index, double value) = 0;
 };
 
 class Vector2 : public Vector
@@ -27,6 +28,7 @@ public:
 	double lenSqr() const override;
 	void normalize() override;
 	double at(unsigned int index) const override;
+	void set(unsigned int index, double value) override;
 	void override(Vector2 v);
 
 	// negation
@@ -75,6 +77,7 @@ public:
 	double lenSqr() const override;
 	void normalize() override;
 	double at(unsigned int index) const override;
+	void set(unsigned int index, double value) override;
 	void override(Vector3 v);
 	Vector3 crossProduct(Vector3 rhs);
 
@@ -124,6 +127,7 @@ public:
 	double lenSqr() const override;
 	void normalize() override;
 	double at(unsigned int index) const override;
+	void set(unsigned int index, double value) override;
 	void override(Vector4 v);
 
 	// negation

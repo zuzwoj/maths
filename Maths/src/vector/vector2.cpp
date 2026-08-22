@@ -21,13 +21,30 @@ void Vector2::normalize()
 
 double Vector2::at(unsigned int index) const
 {
-	switch (index) {
+	switch (index) 
+	{
 	case 0:
 		return x;
 	case 1:
 		return y;
 	default:
 		throw std::invalid_argument("Index must be one of the following: 0, 1");
+	}
+}
+
+void Vector2::set(unsigned int index, double value)
+{
+	switch (index) 
+	{
+	case 0:
+		x = value;
+		break;
+	case 1:
+		y = value;
+		break;
+	default:
+		// ignore
+		break;
 	}
 }
 
