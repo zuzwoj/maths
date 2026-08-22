@@ -86,11 +86,12 @@ void Matrix4x4::override(Matrix4x4 source)
 	}
 }
 
-double Matrix4x4::at(unsigned int row, unsigned int column)
+double Matrix4x4::at(unsigned int row, unsigned int column) const
 {
 	if (row >= 4 || column >= 4)
 	{
-		throw std::invalid_argument("trying to obtain a value of index (" + std::to_string(row) + ", " + std::to_string(column) + ") from Matrix4x4");
+		throw std::invalid_argument("trying to obtain a value of index (" + std::to_string(row) + ", " 
+			+ std::to_string(column) + ") from Matrix4x4");
 	}
 	return elems[row][column];
 }

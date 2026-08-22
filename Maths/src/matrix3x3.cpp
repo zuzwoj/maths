@@ -74,11 +74,12 @@ void Matrix3x3::override(Matrix3x3 source)
 	}
 }
 
-double Matrix3x3::at(unsigned int row, unsigned int column)
+double Matrix3x3::at(unsigned int row, unsigned int column) const
 {
 	if (row >= 3 || column >= 3)
 	{
-		throw std::invalid_argument("trying to obtain a value of index (" + std::to_string(row) + ", " + std::to_string(column) + ") from Matrix3x3");
+		throw std::invalid_argument("trying to obtain a value of index (" + std::to_string(row) + ", " 
+			+ std::to_string(column) + ") from Matrix3x3");
 	}
 	return elems[row][column];
 }
