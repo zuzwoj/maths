@@ -1,5 +1,6 @@
 #include "Maths/vector.h"
 #include <stdexcept>
+#include <iostream>
 
 /****************************************************
 * VECTOR INTERFACE FUNCTIONS
@@ -46,6 +47,11 @@ void Vector2::set(unsigned int index, double value)
 		// ignore
 		break;
 	}
+}
+
+void Vector2::print() const
+{
+	std::cout << x << ", " << y << std::endl;
 }
 
 void Vector2::override(Vector2 v)

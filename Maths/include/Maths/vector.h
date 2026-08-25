@@ -12,6 +12,7 @@ public:
 	virtual void normalize() = 0;
 	virtual double at(unsigned int index) const = 0;
 	virtual void set(unsigned int index, double value) = 0;
+	virtual void print() const = 0;
 };
 
 class Vector2 : public Vector
@@ -29,6 +30,7 @@ public:
 	void normalize() override;
 	double at(unsigned int index) const override;
 	void set(unsigned int index, double value) override;
+	void print() const override;
 	void override(Vector2 v);
 
 	// negation
@@ -78,6 +80,7 @@ public:
 	void normalize() override;
 	double at(unsigned int index) const override;
 	void set(unsigned int index, double value) override;
+	void print() const override;
 	void override(Vector3 v);
 	Vector3 crossProduct(Vector3 rhs);
 
@@ -128,6 +131,7 @@ public:
 	void normalize() override;
 	double at(unsigned int index) const override;
 	void set(unsigned int index, double value) override;
+	void print() const override;
 	void override(Vector4 v);
 
 	// negation

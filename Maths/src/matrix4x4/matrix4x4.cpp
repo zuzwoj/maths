@@ -2,6 +2,7 @@
 #include <cmath>
 #include <stdexcept>
 #include <string>
+#include <iostream>
 
 Matrix4x4::Matrix4x4(
 	double a00, double a01, double a02, double a03,
@@ -94,6 +95,14 @@ double Matrix4x4::at(unsigned int row, unsigned int column) const
 			+ std::to_string(column) + ") from Matrix4x4");
 	}
 	return elems[row][column];
+}
+
+void Matrix4x4::print() const
+{
+	for (int i = 0; i < 4; ++i)
+	{
+		std::cout << elems[i][0] << ", " << elems[i][1] << ", " << elems[i][2] << ", " << elems[i][3] << std::endl;
+	}
 }
 
 Matrix4x4 operator*(Matrix4x4 lhs, const Matrix4x4& rhs)

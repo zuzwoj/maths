@@ -1,6 +1,7 @@
 #include "Maths/matrix3x3.h"
 #include <stdexcept>
 #include <string>
+#include <iostream>
 
 Matrix3x3::Matrix3x3(double a00, double a01, double a02,
 	double a10, double a11, double a12,
@@ -82,6 +83,14 @@ double Matrix3x3::at(unsigned int row, unsigned int column) const
 			+ std::to_string(column) + ") from Matrix3x3");
 	}
 	return elems[row][column];
+}
+
+void Matrix3x3::print() const
+{
+	for (int i = 0; i < 3; ++i)
+	{
+		std::cout << elems[i][0] << ", " << elems[i][1] << ", " << elems[i][2] << std::endl;
+	}
 }
 
 Matrix3x3 operator*(Matrix3x3 lhs, const Matrix3x3& rhs)
