@@ -60,6 +60,11 @@ void Vector3::print() const
 	std::cout << x << ", " << y << ", " << z << std::endl;
 }
 
+bool Vector3::isFinite() const
+{
+	return std::isfinite(x) && std::isfinite(y) && std::isfinite(z);
+}
+
 void Vector3::override(Vector3 v)
 {
 	x = v.x;

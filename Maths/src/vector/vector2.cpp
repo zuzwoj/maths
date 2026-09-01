@@ -54,6 +54,11 @@ void Vector2::print() const
 	std::cout << x << ", " << y << std::endl;
 }
 
+bool Vector2::isFinite() const
+{
+	return std::isfinite(x) && std::isfinite(y);
+}
+
 void Vector2::override(Vector2 v)
 {
 	x = v.x;

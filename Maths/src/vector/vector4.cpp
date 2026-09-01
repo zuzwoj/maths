@@ -66,6 +66,11 @@ void Vector4::print() const
 	std::cout << x << ", " << y << ", " << z << ", " << t << std::endl;
 }
 
+bool Vector4::isFinite() const
+{
+	return std::isfinite(x) && std::isfinite(y) && std::isfinite(z) && std::isfinite(t);
+}
+
 void Vector4::override(Vector4 v)
 {
 	x = v.x;
