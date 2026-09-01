@@ -22,8 +22,8 @@ public:
 	double y;
 
 	constexpr Vector2(double x, double y);
-	constexpr Vector2(double v);
-	constexpr Vector2(Vector3 v);
+	explicit constexpr Vector2(double v);
+	explicit constexpr Vector2(Vector3 v);
 	constexpr Vector2();
 
 	double lenSqr() const override;
@@ -71,9 +71,9 @@ public:
 	double z;
 
 	constexpr Vector3(double x, double y, double z);
-	constexpr Vector3(double v);
-	constexpr Vector3(Vector2 v);
-	constexpr Vector3(Vector4 v);
+	explicit constexpr Vector3(double v);
+	explicit constexpr Vector3(Vector2 v);
+	explicit constexpr Vector3(Vector4 v);
 	constexpr Vector3();
 
 	double lenSqr() const override;
@@ -123,8 +123,8 @@ public:
 	double t;
 
 	constexpr Vector4(double x, double y, double z, double t);
-	constexpr Vector4(double v);
-	constexpr Vector4(Vector3 v);
+	explicit constexpr Vector4(double v);
+	explicit constexpr Vector4(Vector3 v);
 	constexpr Vector4();
 
 	double lenSqr() const override;
