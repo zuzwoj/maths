@@ -181,3 +181,16 @@ double operator*(Vector2 lhs, const Vector2& rhs)
 {
 	return lhs.x * rhs.x + lhs.y * rhs.y;
 }
+
+/****************************************************
+* VECTOR EQUALITY
+****************************************************/
+bool operator==(const Vector2& lhs, const Vector2& rhs)
+{
+	return (lhs.x == rhs.x) && (lhs.y == rhs.y);
+}
+
+bool operator!=(const Vector2& lhs, const Vector2& rhs)
+{
+	return !(lhs == rhs);
+}

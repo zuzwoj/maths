@@ -64,6 +64,10 @@ public:
 	
 	// dot product
 	friend double operator*(Vector2 lhs, const Vector2& rhs);
+
+	// vector equality
+	friend bool operator==(const Vector2& lhs, const Vector2& rhs);
+	friend bool operator!=(const Vector2& lhs, const Vector2& rhs);
 };
 
 class Vector3 : public Vector
@@ -117,6 +121,10 @@ public:
 
 	// dot product
 	friend double operator*(Vector3 lhs, const Vector3& rhs);
+
+	// vector equality
+	friend bool operator==(const Vector3& lhs, const Vector3& rhs);
+	friend bool operator!=(const Vector3& lhs, const Vector3& rhs);
 };
 
 class Vector4 : public Vector
@@ -169,6 +177,10 @@ public:
 
 	// dot product
 	friend double operator*(Vector4 lhs, const Vector4& rhs);
+
+	// vector equality
+	friend bool operator==(const Vector4& lhs, const Vector4& rhs);
+	friend bool operator!=(const Vector4& lhs, const Vector4& rhs);
 };
 
 constexpr Vector2::Vector2(double x, double y) : x(x), y(y) {}

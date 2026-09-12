@@ -207,3 +207,16 @@ double operator*(Vector4 lhs, const Vector4& rhs)
 {
 	return lhs.x * rhs.x + lhs.y * rhs.y + lhs.z * rhs.z + lhs.t * rhs.t;
 }
+
+/****************************************************
+* VECTOR EQUALITY
+****************************************************/
+bool operator==(const Vector4& lhs, const Vector4& rhs)
+{
+	return (lhs.x == rhs.x) && (lhs.y == rhs.y) && (lhs.z == rhs.z) && (lhs.t == rhs.t);
+}
+
+bool operator!=(const Vector4& lhs, const Vector4& rhs)
+{
+	return !(lhs == rhs);
+}
