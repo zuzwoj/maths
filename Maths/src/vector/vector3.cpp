@@ -179,6 +179,10 @@ Vector3 operator*(Vector3 lhs, const double& rhs)
 
 Vector3& Vector3::operator/=(const double& rhs)
 {
+	if (rhs == 0)
+	{
+		throw std::invalid_argument("Cannot divide by 0.");
+	}
 	x /= rhs;
 	y /= rhs;
 	z /= rhs;
@@ -187,6 +191,10 @@ Vector3& Vector3::operator/=(const double& rhs)
 
 Vector3 operator/(Vector3 lhs, const double& rhs)
 {
+	if (rhs == 0)
+	{
+		throw std::invalid_argument("Cannot divide by 0.");
+	}
 	return Vector3(lhs.x / rhs, lhs.y / rhs, lhs.z / rhs);
 }
 

@@ -104,7 +104,7 @@ Vector4& Vector4::operator-=(const Vector4& rhs)
 	x -= rhs.x;
 	y -= rhs.y;
 	z -= rhs.z;
-	t += rhs.t;
+	t -= rhs.t;
 	return *this;
 }
 
@@ -188,6 +188,10 @@ Vector4 operator*(Vector4 lhs, const double& rhs)
 
 Vector4& Vector4::operator/=(const double& rhs)
 {
+	if (rhs == 0)
+	{
+		throw std::invalid_argument("Cannot divide by 0.");
+	}
 	x /= rhs;
 	y /= rhs;
 	z /= rhs;
@@ -197,6 +201,10 @@ Vector4& Vector4::operator/=(const double& rhs)
 
 Vector4 operator/(Vector4 lhs, const double& rhs)
 {
+	if (rhs == 0)
+	{
+		throw std::invalid_argument("Cannot divide by 0.");
+	}
 	return Vector4(lhs.x / rhs, lhs.y / rhs, lhs.z / rhs, lhs.t / rhs);
 }
 

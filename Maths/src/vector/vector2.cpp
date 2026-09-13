@@ -164,6 +164,10 @@ Vector2 operator*(Vector2 lhs, const double& rhs)
 
 Vector2& Vector2::operator/=(const double& rhs)
 {
+	if (rhs == 0)
+	{
+		throw std::invalid_argument("Cannot divide by 0.");
+	}
 	x /= rhs;
 	y /= rhs;
 	return *this;
@@ -171,6 +175,10 @@ Vector2& Vector2::operator/=(const double& rhs)
 
 Vector2 operator/(Vector2 lhs, const double& rhs)
 {
+	if (rhs == 0)
+	{
+		throw std::invalid_argument("Cannot divide by 0.");
+	}
 	return Vector2(lhs.x / rhs, lhs.y / rhs);
 }
 
