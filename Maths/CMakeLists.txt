@@ -20,6 +20,10 @@ add_library(Maths STATIC
     "src/vector/vector2.cpp"
     "src/vector/vector3.cpp"
     "src/vector/vector4.cpp" 
+    "src/vectorF/vectorF.cpp"
+    "src/vectorF/vector2F.cpp"
+    "src/vectorF/vector3F.cpp"
+    "src/vectorF/vector4F.cpp" 
     "src/functions.cpp")
 
 target_include_directories(Maths
